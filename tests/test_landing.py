@@ -46,6 +46,19 @@ def test_marketing_landing_demo_window_matches_the_current_14_day_story():
     assert '<span>Dag 30</span>' not in html
 
 
+def test_public_example_analysis_is_disclosed_and_actionable_without_login():
+    with TestClient(app) as client:
+        html = client.get('/').text
+        script = client.get('/static/landing.js').text
+
+    assert 'href="#produktexempel"' in html
+    assert '<details class="demo-analysis">' in html
+    assert 'Fiktiv demodata' in html
+    assert '4,73x' in html and '3,45x' in html
+    assert "'demo.analysis':" in script
+    assert 'not a forecast or an executed budget change' in script
+
+
 def test_marketing_landing_marks_ga4_as_current_private_beta_integration():
     with TestClient(app) as client:
         html = client.get('/static/landing.html').text
