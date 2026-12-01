@@ -1,6 +1,6 @@
 # Vexmera owner final input
 
-Last updated: 2026-11-08
+Last updated: 2026-12-01
 
 Fill only the fields below. Everything else in the legal/privacy preparation is already separated into verified technical facts or explicit legal-review items.
 
@@ -9,7 +9,7 @@ Fill only the fields below. Everything else in the legal/privacy preparation is 
 - Legal business/entity name: [TO BE FILLED]
 - Swedish organisation/registration number, if applicable: [TO BE FILLED]
 - Registered/postal address: [TO BE FILLED]
-- Verified public privacy/support email: [CONFIRM]. `/privacy` and `/terms` currently publish `vexmera.platform@gmail.com`; confirm ownership, monitoring and whether to keep it. A new domain alias must not be invented or assumed to work.
+- Public privacy/support email: `vexmera.platform@gmail.com`. The owner confirmed access to this inbox on 2026-12-01, and the marketing footer, `/privacy` and `/terms` already publish this address. Incoming delivery, reply handling and regular monitoring remain to be tested. A domain alias is optional and must not be published without verification.
 - Intended pilot customer type: B2B only / other: [TO BE FILLED]
 
 ## Required business/legal decisions

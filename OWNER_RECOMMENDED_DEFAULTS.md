@@ -61,7 +61,7 @@ Do not insert an arbitrary numeric liability cap into public Terms without legal
 1. Exact legal entity/business name.
 2. Organisation/registration number, if applicable.
 3. Registered/postal address.
-4. Official `@vexmera.com` privacy/support address.
+4. Public privacy/support address: `vexmera.platform@gmail.com` (owner confirmed inbox access 2026-12-01; delivery and monitoring still to verify).
 5. Whether the first external pilot is strictly B2B.
 6. Final legal approval of governing law/dispute/liability/refund wording.
 7. Confirmation of VAT registration/accounting treatment for live billing.

@@ -92,13 +92,13 @@ Completed foundations:
 Remaining owner/legal gates:
 
 - confirm full legal entity/business name, registration details and required postal address;
-- choose one verified privacy/support contact and align marketing + legal pages;
+- confirm incoming delivery, reply handling and regular monitoring for the already aligned public privacy/support contact `vexmera.platform@gmail.com`;
 - finalize longer-lived retention rules for AI history, synced data, competitor records, feedback, email/provider logs and billing/compliance records;
 - verify processor/subprocessor contracts, roles, transfer safeguards and public disclosures;
 - complete final Privacy Policy and Beta Terms review;
 - decide VAT/tax treatment before live paid launch.
 
-Do not replace the current contact mismatch with an unverified domain alias solely for appearance.
+Do not replace the aligned public contact with an unverified domain alias solely for appearance.
 
 ## Google Ads status
 
