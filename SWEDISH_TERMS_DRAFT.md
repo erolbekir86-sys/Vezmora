@@ -67,12 +67,12 @@ Fyll i tillämplig lag, behörig domstol och eventuella obligatoriska regler eft
 - Juridisk operatör: [TO BE ADDED]
 - Organisationsnummer: [TO BE ADDED]
 - Juridisk/postadress: [TO BE ADDED]
-- Kontaktadress: [TO BE ADDED]
+- Kontaktadress: vexmera.platform@gmail.com (ägaren har bekräftat inloggning; mottagning och bevakning ska verifieras före publicering)
 
 ## Måste beslutas före publicering
 1. Exakt juridisk avtalspart.
 2. Organisationsnummer och adress.
-3. Officiell support-/legal-/privacy-adress på `@vexmera.com`.
+3. Kontrollera att `vexmera.platform@gmail.com` tar emot meddelanden, att svar fungerar och att inkorgen bevakas. En separat domänadress kan införas senare om den verifieras.
 4. Moms/VAT-hantering för livebetalningar.
 5. Återbetalningspolicy och konsekvenser vid misslyckad betalning.
 6. Tillämplig lag och forum.

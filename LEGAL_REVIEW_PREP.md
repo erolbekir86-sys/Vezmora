@@ -28,9 +28,9 @@ Do not publish placeholders or inferred personal details as facts. Confirm:
 - [ ] Governing-law / dispute wording for customer terms
 - [ ] Whether the five-company pilot is contracted with businesses only
 
-### Current contact inconsistency
+### Current contact status
 
-The public marketing footer and the published Privacy/Terms pages do not currently use one verified contact address. Domain mail forwarding for `vexmera.com` has been observed as active, but that does **not** prove that a particular alias such as `hello@...`, `support@...` or `privacy@...` exists or is monitored.
+The public marketing footer and the published Privacy/Terms pages consistently use `vexmera.platform@gmail.com`. The owner confirmed access to its inbox on 2026-12-01. Incoming delivery, reply handling and ongoing monitoring have not yet been verified. Domain mail forwarding for `vexmera.com` does **not** prove that a particular alias such as `hello@...`, `support@...` or `privacy@...` exists or is monitored.
 
 Do not change DNS/domain configuration or publish a new domain alias until the owner has explicitly selected and verified the address.
 

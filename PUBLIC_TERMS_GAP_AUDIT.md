@@ -4,7 +4,7 @@ The current production `/terms` page is functional and accessible, but it is mor
 
 ## Items requiring confirmation
 1. **Contracting party** — current public Terms use the brand name Vexmera without identifying the legal operator/entity.
-2. **Contact address** — current public Terms use `vexmera.platform@gmail.com`; the Private Beta readiness plan calls for a verified official `@vexmera.com` support/privacy/legal channel.
+2. **Contact address** — the marketing footer, Privacy and Terms consistently use `vexmera.platform@gmail.com`; the owner confirmed inbox access on 2026-12-01. Verify incoming delivery, replies and ongoing monitoring. A `@vexmera.com` alias is optional, not a prerequisite merely for branding.
 3. **Refund wording** — current public Terms state that paid fees are generally non-refundable except where law requires otherwise. This should match the final B2B policy and Stripe configuration before live billing.
 4. **Taxes/VAT** — current public Terms say applicable taxes will be presented, but the final Swedish/EU VAT treatment has not yet been owner-approved for live billing.
 5. **Governing law/forum** — current public Terms definitively select Swedish law and competent Swedish courts. The newer legal-readiness drafts intentionally keep this as an owner/legal decision until confirmed.
