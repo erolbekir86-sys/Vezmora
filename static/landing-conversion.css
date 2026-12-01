@@ -1,6 +1,11 @@
 /* Vexmera conversion layer
    Purpose: product-first hierarchy, honest proof, tighter mobile rhythm and clearer CTAs. */
 
+.demo-analysis summary{display:inline-flex;list-style:none;cursor:pointer}
+.demo-analysis summary::-webkit-details-marker{display:none}
+.demo-analysis summary:focus-visible,.mini-action:focus-visible{outline:2px solid var(--gold-dark,#8f6733);outline-offset:3px}
+.demo-analysis p{margin:14px 0 0;color:var(--muted);font-size:12px;line-height:1.6}
+
 .conversion-section{
   position:relative;
   width:min(1180px,calc(100% - 40px));
