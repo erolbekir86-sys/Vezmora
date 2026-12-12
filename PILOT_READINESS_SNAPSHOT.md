@@ -1,8 +1,15 @@
 # Vexmera private beta readiness snapshot
 
-Last reviewed: 2026-12-01
+Last reviewed: 2026-12-12
 
 This is the canonical non-secret operational snapshot for the five-company read-only Private Beta.
+
+## 2026-12-12 public production check
+
+- A revision-pinned GET-only runtime preflight verified production commit `57f8e22a69b3a14b52da9506d2c295376da1a865` on `vexmera.com`. It confirmed safe transport and that external marketing execution, Autopilot execution, Meta execution scope and developer token display were disabled.
+- The GET-only public legal preflight confirmed the homepage, Privacy and Terms were reachable and linked. It does not establish legal approval or public inbox monitoring.
+- The public dashboard and Pulse chart were displaying synthetic values alongside live labels. This branch labels them as demos in Swedish and English and identifies illustrative recommendations. These edits are not part of the production baseline above until separately deployed and verified.
+- No new authenticated production walkthrough or real provider sync was performed. The pilot decision stays **NO-GO**. For the first consenting company, verify legal/contact sign-off, onboarding and one approved read-only data source. Do not wait for every optional connector, and do not enable billing or campaign execution for the free pilot.
 
 ## 2026-12-01 review
 

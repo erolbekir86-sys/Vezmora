@@ -36,6 +36,28 @@ def test_marketing_landing_is_shipped_as_public_static_asset():
     assert 'DEMO DATA' in script.text
 
 
+def test_marketing_widgets_disclose_fictional_values_in_both_languages():
+    with TestClient(app) as client:
+        html = client.get('/').text
+        script = client.get('/static/landing.js').text
+
+    assert '<div class="floating-card floating-two"><span data-i18n="dash.demo">DEMODATA</span>' in html
+    assert '<span data-i18n="pulse.performance">Resultatpuls</span><small data-i18n="dash.demo">DEMODATA</small>' in html
+    assert 'data-i18n="float.synthetic">Fiktiva exempelvärden</small>' in html
+    assert 'data-i18n="dash.effect">Illustrativ effekt</span>' in html
+    assert 'data-i18n="how.impact">Exempelvärde: +18 %</span>' in html
+    assert '>LIVE DATA<' not in html and '<small>LIVE</small>' not in html
+
+    for key, swedish, english in (
+        ('dash.demo', 'DEMODATA', 'DEMO DATA'),
+        ('float.synthetic', 'Fiktiva exempelvärden', 'Fictional example values'),
+        ('dash.effect', 'Illustrativ effekt', 'Illustrative impact'),
+        ('how.impact', 'Exempelvärde: +18 %', 'Example value: +18%'),
+    ):
+        for value in (swedish, english):
+            assert f"'{key}':'{value}'" in script
+
+
 def test_marketing_landing_demo_window_matches_the_current_14_day_story():
     with TestClient(app) as client:
         html = client.get('/static/landing.html').text
